@@ -21,6 +21,7 @@
 	},
 	"devDependencies": {
 		"@inialum/token-generator": "^0.3.0",
+		"@types/node": "24.19.5",
 		"@vitest/coverage-v8": "^4.0.14",
 		"discord-api-types": "^0.38.34",
 		"typescript": "^5.9.3",
