@@ -29,3 +29,7 @@ This is a pnpm + Turborepo monorepo (`pnpm-workspace.yaml`) with three publishab
 
 ### Known gotcha
 - The Swagger UI page at `GET /docs/v1` currently renders blank under local `wrangler dev` (`ReferenceError: __name is not defined`) because the inline `DisableTryItOutPlugin` is serialized with an esbuild `keepNames` helper that is undefined in the browser. The raw OpenAPI spec at `GET /schema/v1` works fine. This is a pre-existing issue, not an environment setup problem.
+
+## GitHub Actions
+
+After adding, removing, or renaming workflows or changing `uses:`, run [`gh actions-lock`](https://github.com/github/gh-actions-lock) and commit the updated `.github/workflows/actions.lock`. Run `gh actions-lock --verify` to check the result.
