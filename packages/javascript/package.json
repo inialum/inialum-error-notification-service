@@ -38,12 +38,12 @@
 		"openapi-fetch": "^0.15.0"
 	},
 	"devDependencies": {
-		"@tsconfig/vite-react": "^7.0.2",
-		"@vitest/coverage-v8": "^4.0.14",
-		"msw": "^2.12.3",
-		"openapi-typescript": "^7.10.1",
-		"tsup": "^8.5.1",
-		"typescript": "^5.9.3",
-		"vitest": "^4.0.14"
+		"@tsconfig/vite-react": "^8.1.2",
+		"@vitest/coverage-v8": "^5.1.2",
+		"msw": "^3.0.12",
+		"openapi-typescript": "^7.13.0",
+		"tsup": "^9.0.0",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	}
 }

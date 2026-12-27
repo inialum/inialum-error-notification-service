@@ -40,10 +40,10 @@
 		"@inialum/error-notification-service-javascript-sdk": "workspace:^"
 	},
 	"devDependencies": {
-		"@vitest/coverage-v8": "^4.0.14",
+		"@vitest/coverage-v8": "^5.1.2",
 		"hono": "^4.10.7",
-		"tsup": "^8.5.1",
-		"typescript": "^5.9.3",
-		"vitest": "^4.0.14"
+		"tsup": "^9.0.0",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	}
 }
