@@ -24,7 +24,7 @@
 		"@vitest/coverage-v8": "^4.0.14",
 		"discord-api-types": "^0.38.34",
 		"typescript": "^5.9.3",
-		"vitest": "^4.0.14",
+		"vitest": "^4.1.11",
 		"wrangler": "^4.51.0"
 	}
 }
