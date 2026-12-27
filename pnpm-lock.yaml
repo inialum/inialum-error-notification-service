@@ -224,7 +224,7 @@ importers:
         version: 0.3.0
       '@vitest/coverage-v8':
         specifier: ^4.0.14
-        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1))
+        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1))
       discord-api-types:
         specifier: ^0.38.34
         version: 0.38.34
@@ -233,7 +233,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.0.14
-        version: 4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1)
+        version: 4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1)
       wrangler:
         specifier: ^4.51.0
         version: 4.51.0(@cloudflare/workers-types@4.20251128.0)
@@ -265,7 +265,7 @@ importers:
     devDependencies:
       '@vitest/coverage-v8':
         specifier: ^4.0.14
-        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1))
+        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1))
       hono:
         specifier: ^4.10.7
         version: 4.10.7
@@ -277,7 +277,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.0.14
-        version: 4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1)
+        version: 4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1)
 
   packages/javascript:
     dependencies:
@@ -288,12 +288,15 @@ importers:
       '@tsconfig/vite-react':
         specifier: ^7.0.2
         version: 7.0.2
+      '@types/node':
+        specifier: ^24.19.5
+        version: 24.19.5
       '@vitest/coverage-v8':
         specifier: ^4.0.14
-        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1))
+        version: 4.0.14(supports-color@10.2.2)(vitest@4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1))
       msw:
         specifier: ^2.12.3
-        version: 2.12.3(typescript@5.9.3)
+        version: 2.12.3(@types/node@24.19.5)(typescript@5.9.3)
       openapi-typescript:
         specifier: ^7.10.1
         version: 7.10.1(typescript@5.9.3)
@@ -305,7 +308,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.0.14
-        version: 4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1)
+        version: 4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1)
 
 packages:
 
@@ -1433,6 +1436,9 @@ packages:
   '@types/estree@1.0.8':
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
 
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
+
   '@types/statuses@2.0.6':
     resolution: {integrity: sha512-xMAgYwceFhRA2zY+XbEA7mxYbA093wdiW8Vu6gZPGWy9cmOyU9XesH1tNcEWsKFd5Vzrqx5T3D38PWx1FIIXkA==}
 
@@ -2192,6 +2198,9 @@ packages:
   ufo@1.6.1:
     resolution: {integrity: sha512-9a4/uxlTWJ4+a5i0ooc1rU7C7YOw3wT+UGqdeNNHWnOF9qcMBgLRS+4IYUqbczewFx4mLEig6gawh7X6mFlEkA==}
 
+  undici-types@7.24.6:
+    resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==}
+
   undici@7.14.0:
     resolution: {integrity: sha512-Vqs8HTzjpQXZeXdpsfChQTlafcMQaaIwnGwLam1wudSSjlJeQ3bw1j+TLPePgrCnCpUXx7Ba5Pdpf5OBih62NQ==}
     engines: {node: '>=20.18.1'}
@@ -2942,25 +2951,31 @@ snapshots:
 
   '@inquirer/ansi@1.0.2': {}
 
-  '@inquirer/confirm@5.1.21':
+  '@inquirer/confirm@5.1.21(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 10.3.2
-      '@inquirer/type': 3.0.10
+      '@inquirer/core': 10.3.2(@types/node@24.19.5)
+      '@inquirer/type': 3.0.10(@types/node@24.19.5)
+    optionalDependencies:
+      '@types/node': 24.19.5
 
-  '@inquirer/core@10.3.2':
+  '@inquirer/core@10.3.2(@types/node@24.19.5)':
     dependencies:
       '@inquirer/ansi': 1.0.2
       '@inquirer/figures': 1.0.15
-      '@inquirer/type': 3.0.10
+      '@inquirer/type': 3.0.10(@types/node@24.19.5)
       cli-width: 4.1.0
       mute-stream: 2.0.0
       signal-exit: 4.1.0
       wrap-ansi: 6.2.0
       yoctocolors-cjs: 2.1.3
+    optionalDependencies:
+      '@types/node': 24.19.5
 
   '@inquirer/figures@1.0.15': {}
 
-  '@inquirer/type@3.0.10': {}
+  '@inquirer/type@3.0.10(@types/node@24.19.5)':
+    optionalDependencies:
+      '@types/node': 24.19.5
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3164,9 +3179,13 @@ snapshots:
 
   '@types/estree@1.0.8': {}
 
+  '@types/node@24.19.5':
+    dependencies:
+      undici-types: 7.24.6
+
   '@types/statuses@2.0.6': {}
 
-  '@vitest/coverage-v8@4.0.14(supports-color@10.2.2)(vitest@4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1))':
+  '@vitest/coverage-v8@4.0.14(supports-color@10.2.2)(vitest@4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1))':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.0.14
@@ -3179,7 +3198,7 @@ snapshots:
       obug: 2.1.1
       std-env: 3.10.0
       tinyrainbow: 3.0.3
-      vitest: 4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1)
+      vitest: 4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -3192,14 +3211,14 @@ snapshots:
       chai: 6.2.1
       tinyrainbow: 3.0.3
 
-  '@vitest/mocker@4.0.14(msw@2.12.3(typescript@5.9.3))(vite@7.2.4(yaml@2.9.1))':
+  '@vitest/mocker@4.0.14(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(vite@7.2.4(@types/node@24.19.5)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.0.14
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      msw: 2.12.3(typescript@5.9.3)
-      vite: 7.2.4(yaml@2.9.1)
+      msw: 2.12.3(@types/node@24.19.5)(typescript@5.9.3)
+      vite: 7.2.4(@types/node@24.19.5)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.0.14':
     dependencies:
@@ -3630,9 +3649,9 @@ snapshots:
 
   ms@2.1.3: {}
 
-  msw@2.12.3(typescript@5.9.3):
+  msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3):
     dependencies:
-      '@inquirer/confirm': 5.1.21
+      '@inquirer/confirm': 5.1.21(@types/node@24.19.5)
       '@mswjs/interceptors': 0.40.0
       '@open-draft/deferred-promise': 2.2.0
       '@types/statuses': 2.0.6
@@ -3957,6 +3976,8 @@ snapshots:
 
   ufo@1.6.1: {}
 
+  undici-types@7.24.6: {}
+
   undici@7.14.0: {}
 
   unenv@2.0.0-rc.24:
@@ -3965,7 +3986,7 @@ snapshots:
 
   until-async@3.0.2: {}
 
-  vite@7.2.4(yaml@2.9.1):
+  vite@7.2.4(@types/node@24.19.5)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -3974,13 +3995,14 @@ snapshots:
       rollup: 4.53.3
       tinyglobby: 0.2.15
     optionalDependencies:
+      '@types/node': 24.19.5
       fsevents: 2.3.3
       yaml: 2.9.1
 
-  vitest@4.0.14(msw@2.12.3(typescript@5.9.3))(yaml@2.9.1):
+  vitest@4.0.14(@types/node@24.19.5)(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(yaml@2.9.1):
     dependencies:
       '@vitest/expect': 4.0.14
-      '@vitest/mocker': 4.0.14(msw@2.12.3(typescript@5.9.3))(vite@7.2.4(yaml@2.9.1))
+      '@vitest/mocker': 4.0.14(msw@2.12.3(@types/node@24.19.5)(typescript@5.9.3))(vite@7.2.4(@types/node@24.19.5)(yaml@2.9.1))
       '@vitest/pretty-format': 4.0.14
       '@vitest/runner': 4.0.14
       '@vitest/snapshot': 4.0.14
@@ -3997,8 +4019,10 @@ snapshots:
       tinyexec: 0.3.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.0.3
-      vite: 7.2.4(yaml@2.9.1)
+      vite: 7.2.4(@types/node@24.19.5)(yaml@2.9.1)
       why-is-node-running: 2.3.0
+    optionalDependencies:
+      '@types/node': 24.19.5
     transitivePeerDependencies:
       - jiti
       - less
