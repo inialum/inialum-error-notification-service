@@ -10,11 +10,11 @@ export default defineConfig({
 		alias: [
 			{
 				find: '@Root',
-				replacement: resolve(__dirname, '.'),
+				replacement: resolve(import.meta.dirname, '.'),
 			},
 			{
 				find: '@',
-				replacement: resolve(__dirname, './src'),
+				replacement: resolve(import.meta.dirname, './src'),
 			},
 		],
 	},

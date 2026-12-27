@@ -128,7 +128,7 @@ export const notifyError = async (
 }
 
 export type {
-	ErrorNotificationOptions,
 	EnvironmentType,
+	ErrorNotificationOptions,
 	ErrorNotificationPayload,
 }

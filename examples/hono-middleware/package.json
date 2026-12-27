@@ -7,11 +7,11 @@
 	},
 	"dependencies": {
 		"@inialum/error-notification-service-hono-middleware": "workspace:^",
-		"hono": "^4.10.7"
+		"hono": "^5.0.3"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^4.20251128.0",
-		"typescript": "^5.9.3",
+		"@cloudflare/workers-types": "^5.20261217.1",
+		"typescript": "^7.1.2",
 		"wrangler": "^4.51.0"
 	}
 }
