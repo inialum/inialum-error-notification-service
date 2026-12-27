@@ -39,6 +39,7 @@
 	},
 	"devDependencies": {
 		"@tsconfig/vite-react": "^7.0.2",
+		"@types/node": "^24.19.5",
 		"@vitest/coverage-v8": "^4.0.14",
 		"msw": "^2.12.3",
 		"openapi-typescript": "^7.10.1",
