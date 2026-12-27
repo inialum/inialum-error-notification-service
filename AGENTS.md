@@ -10,7 +10,7 @@ This is a pnpm + Turborepo monorepo (`pnpm-workspace.yaml`) with three publishab
 - `examples/hono-middleware` — a Workers example that consumes the Hono middleware.
 
 ### Toolchain
-- Node is pinned by `.node-version` / `devEngines.runtime` (24.11.1) and pnpm by `packageManager` / `devEngines.packageManager` in `package.json` (11.21.0). A login shell resolves these via `nvm` (24.11.1 is the nvm default); non-login shells may fall back to a system Node 22, so prefer a login shell / `nvm use` if you hit version issues.
+- Node is pinned by `.node-version` / `devEngines.runtime` (24.24.0) and pnpm by `packageManager` / `devEngines.packageManager` in `package.json` (12.31.0). A login shell resolves these via `nvm`; non-login shells may fall back to a system Node 22, so prefer a login shell / `nvm use` if you hit version issues.
 
 ### Standard commands (from repo root; see root `package.json` scripts)
 - Lint: `pnpm lint` (Biome). Auto-fix: `pnpm fix`.
