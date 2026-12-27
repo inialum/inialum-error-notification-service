@@ -1,10 +1,11 @@
 {
-	"$schema": "https://unpkg.com/@changesets/config@3.0.3/schema.json",
+	"$schema": "https://unpkg.com/@changesets/config@4.1.0/schema.json",
 	"changelog": [
 		"@changesets/changelog-github",
 		{ "repo": "inialum/inialum-error-notification-service" }
 	],
 	"commit": false,
+	"format": false,
 	"access": "public",
 	"baseBranch": "main",
 	"updateInternalDependencies": "patch",

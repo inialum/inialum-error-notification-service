@@ -81,3 +81,6 @@ jobs:
           create-github-releases: true
           version-script: pnpm version:ci
           publish-script: pnpm publish:ci
+        env:
+          # @changesets/changelog-github reads this when resolving release commits.
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
