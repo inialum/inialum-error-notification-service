@@ -6,5 +6,5 @@ packages:
 allowBuilds:
   esbuild: true
   msw: true
-  sharp: true
+  sharp: false
   workerd: true
