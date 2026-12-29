@@ -1,7 +1,8 @@
 {
 	"compilerOptions": {
 		"target": "es2022",
-		"moduleResolution": "node",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
 		"noEmit": true,
 		"esModuleInterop": true,
 		"strict": true,
@@ -10,7 +11,6 @@
 		"types": ["vitest/globals", "node"],
 		"jsx": "react-jsx",
 		"jsxImportSource": "hono/jsx",
-		"baseUrl": ".",
 		"paths": {
 			"@/*": ["./src/*"],
 			"@Root/*": ["./*"]
