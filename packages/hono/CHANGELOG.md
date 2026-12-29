@@ -1,5 +1,13 @@
 # @inialum/error-notification-service-hono-middleware
 
+## 0.5.1
+
+### Patch Changes
+
+- [#189](https://github.com/inialum/inialum-error-notification-service/pull/189) [`7742107`](https://github.com/inialum/inialum-error-notification-service/commit/77421072a587d33ec7113ff37d3aeda3b1efab8f) Thanks [@ryoheinan](https://github.com/ryoheinan)! - Update the notification client's openapi-fetch dependency to 0.17 and build the middleware against Hono 5.
+- Updated dependencies [[`7742107`](https://github.com/inialum/inialum-error-notification-service/commit/77421072a587d33ec7113ff37d3aeda3b1efab8f)]:
+  - @inialum/error-notification-service-javascript-sdk@0.5.1
+
 ## 0.5.0
 
 ### Minor Changes
